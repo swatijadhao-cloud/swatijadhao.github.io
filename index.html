@@ -4,92 +4,240 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Swati Jadhao | Cloud & Backend Engineer</title>
+
   <style>
+    :root {
+      --bg: #0f172a;
+      --card: #020617;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+
     body {
-      font-family: Arial, sans-serif;
       margin: 0;
-      padding: 0;
-      background: #0f172a;
-      color: #e5e7eb;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
     }
+
     header {
-      padding: 60px 20px;
+      background: linear-gradient(180deg, #020617, #0f172a);
+      padding: 70px 20px;
       text-align: center;
-      background: #020617;
     }
-    h1 { font-size: 36px; margin-bottom: 10px; }
-    h2 { color: #38bdf8; }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: var(--muted);
+      margin: 6px 0;
+      font-size: 16px;
+    }
+
     section {
-      max-width: 1000px;
+      max-width: 1100px;
       margin: auto;
-      padding: 40px 20px;
+      padding: 50px 20px;
     }
-    .card {
-      background: #020617;
-      padding: 20px;
-      border-radius: 8px;
+
+    h2 {
+      color: var(--accent);
       margin-bottom: 20px;
+      font-size: 26px;
     }
+
+    .card {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
     footer {
+      background: #020617;
       text-align: center;
       padding: 20px;
-      background: #020617;
+      color: var(--muted);
       font-size: 14px;
     }
-    a { color: #38bdf8; text-decoration: none; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
   </style>
 </head>
 
 <body>
 
+<!-- ================= HEADER ================= -->
 <header>
   <h1>Swati Jadhao</h1>
   <p>Specialist – Cloud Engineering | Node.js Full Stack Developer</p>
-  <p>Pune, India · swati.jadhao@ltimindtree.com</p>
+  <p>Pune, India · Swati.Jadhao@ltimindtree.com</p>
 </header>
 
+<!-- ================= ABOUT ================= -->
 <section>
   <h2>About Me</h2>
-  <p>
-    Node.js Full Stack Developer with 9+ years of experience in building
-    scalable backend systems and cloud‑native platforms. Currently working
-    on an AI/ML Media Intelligence Platform for Paramount on Google Cloud Platform,
-    focusing on backend APIs and Human‑in‑the‑Loop workflows.
-  </p>
-</section>
-
-<section>
-  <h2>Core Skills</h2>
   <div class="card">
-    <p><b>Backend:</b> Node.js, Express.js, Python</p>
-    <p><b>Cloud:</b> GCP (Cloud Run, BigQuery), AWS (Lambda, SNS, S3)</p>
-    <p><b>Databases:</b> BigQuery, MongoDB, SQL</p>
-    <p><b>Tools:</b> Git, GitHub, CI/CD, Postman</p>
+    <p>
+      Experienced <b>Node.js Full Stack Developer</b> with <b>9+ years</b> of expertise in
+      building scalable backend systems and cloud‑native platforms.
+      Strong domain exposure across <b>Media & Entertainment, AI/ML platforms,
+      IoT, Healthcare, Health Insurance, and Financial Services</b>.
+    </p>
+    <p>
+      Currently working on an <b>AI/ML Media Intelligence Platform for Paramount</b>
+      on <b>Google Cloud Platform</b>, focusing on backend APIs,
+      Human‑in‑the‑Loop (HITL) workflows, and large‑scale metadata processing.
+    </p>
   </div>
 </section>
 
+<!-- ================= SKILLS ================= -->
 <section>
-  <h2>Featured Project</h2>
+  <h2>Core Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <b>Domains</b>
+      <p>Media & Entertainment, AI/ML, IoT, Healthcare, Health Insurance, Financial</p>
+    </div>
+    <div class="card">
+      <b>Backend & Frontend</b>
+      <p>Node.js, JavaScript, Express.js, React.js, Python</p>
+    </div>
+    <div class="card">
+      <b>Cloud Platforms</b>
+      <p>GCP (Cloud Run, BigQuery, Secret Manager), AWS (Lambda, S3, SNS, SES, CloudWatch)</p>
+    </div>
+    <div class="card">
+      <b>Databases & Tools</b>
+      <p>BigQuery, MongoDB, SQL, Git, GitHub, GitLab, CI/CD, Jira, Swagger, Postman</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section>
+  <h2>Featured Projects</h2>
+
+  <!-- Project 1 -->
   <div class="card">
-    <h3>AI/ML Media Intelligence Platform – Paramount</h3>
+    <h3>AI/ML Media Intelligence Platform – Paramount (GCP)</h3>
+    <p><b>Role:</b> Backend Engineer – UC1 Artwork Tagging</p>
     <p>
-      AI‑driven platform enabling artwork image tagging with a Human‑in‑the‑Loop
-      review mechanism before metadata curation.
+      AI‑driven platform modernizing media workflows using Google Cloud Platform.
+      Worked on <b>UC1 – Artwork Tagging</b>, enabling AI‑generated metadata extraction
+      with a <b>Human‑in‑the‑Loop review layer</b>.
     </p>
     <ul>
-      <li>Developed scalable Node.js backend APIs</li>
-      <li>Implemented HITL review and approval flows</li>
-      <li>Integrated BigQuery pipelines for metadata storage</li>
-      <li>Deployed services on GCP Cloud Run</li>
+      <li>Designed and developed scalable Node.js backend APIs</li>
+      <li>Implemented HITL review and approval workflows</li>
+      <li>Integrated BigQuery pipelines for curated metadata storage</li>
+      <li>Optimized APIs for high‑volume metadata processing</li>
+      <li>Deployed services on GCP Cloud Run with secure secret management</li>
+      <li>Implemented logging, monitoring, and observability</li>
+      <li>Collaborated with UI, AI/ML, and DevOps teams</li>
+    </ul>
+    <p><b>Tech:</b> Node.js, Express.js, BigQuery, Cloud Run, GCP Secret Manager</p>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="card">
+    <h3>USAN AI, 1C1H & RTC – AHFC Honda (AWS)</h3>
+    <p>
+      Delivered AI‑driven and serverless solutions leveraging AWS services
+      to enhance customer experience and operational efficiency.
+    </p>
+    <ul>
+      <li>Built AWS Step Functions workflows for document processing</li>
+      <li>Developed Python‑based serverless applications</li>
+      <li>Implemented CI/CD pipelines using AWS CodePipeline and Jenkins</li>
+      <li>Integrated S3 storage and SNS notifications</li>
+      <li>Monitored production systems using CloudWatch</li>
+    </ul>
+    <p><b>Tech:</b> AWS Lambda, Step Functions, S3, SNS, Python, Node.js</p>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="card">
+    <h3>Government Project – TAMM (UAE Onsite)</h3>
+    <p>
+      Government services platform enabling citizens to access registrations,
+      payments, and secure document exchange.
+    </p>
+    <ul>
+      <li>Requirement analysis, estimation, and delivery planning</li>
+      <li>React.js UI enhancements and reusable components</li>
+      <li>Collaboration with UX teams to improve user experience</li>
+    </ul>
+    <p><b>Tech:</b> React.js, Node.js, GitLab, Jira</p>
+  </div>
+
+  <!-- Project 4 -->
+  <div class="card">
+    <h3>TATA AIA Smart Service Platform</h3>
+    <p>
+      Life insurance admin platform supporting policy management
+      and operational reporting.
+    </p>
+    <ul>
+      <li>Developed admin portals using React.js and Node.js</li>
+      <li>Worked with SQL databases for data processing</li>
+      <li>Supported reporting and analysis features</li>
+    </ul>
+    <p><b>Tech:</b> React.js, Node.js, SQL</p>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section>
+  <h2>Professional Experience</h2>
+  <div class="card">
+    <p><b>LTIMindtree (LTM)</b> – Specialist, Cloud Engineering</p>
+    <p><b>Accenture</b> – Senior Analyst (Mar 2021 – Sep 2022)</p>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section>
+  <h2>Certifications & Training</h2>
+  <div class="card">
+    <ul>
+      <li>AWS Associate Developer – Training</li>
+      <li>GitHub Copilot</li>
+      <li>MongoDB</li>
+      <li>React.js</li>
     </ul>
   </div>
 </section>
 
+<!-- ================= EDUCATION ================= -->
 <section>
-  <h2>Experience</h2>
+  <h2>Education</h2>
   <div class="card">
-    <p><b>LTIMindtree (LTM)</b> – Specialist, Cloud Engineering</p>
-    <p><b>Accenture</b> – Senior Analyst</p>
+    <p>Bachelor of Engineering (ENTC) – 2016</p>
   </div>
 </section>
 
@@ -99,4 +247,3 @@
 
 </body>
 </html>
-``
